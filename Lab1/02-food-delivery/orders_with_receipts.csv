@@ -1,0 +1,193 @@
+order_id,restaurant,cuisine,city,distance,unit,minutes,slot,weather,payment,rating,by_restaurant,items,total,tip
+310069,Salad Bowl,Salad,Skopje,5.0,km,23.0,Late night,Clear,Cash,5.0,False,2,770,0
+283894,Pizza House,Pizza,Skopje,3 650,m,30.0,Lunch,Clear,Card,3.0,False,4,860,60
+832866,Sushi Bar,Sushi,Skopje,4 700,m,,Lunch,Rain,Cash,3.0,True,2,710,0
+582431,Home Kitchen,Traditional,Skopje,2.7,km,25.0,Lunch,Rain,Card,4.0,False,3,1240,60
+662069,Snack Corner,Small plates,Skopje,2.4,km,26.0,Late night,Clear,Card,4.0,True,2,450,30
+101854,Salad Bowl,Salad,Skopje,3.6,km,25.0,Dinner,Clear,Cash,5.0,False,2,600,10
+855520,Bakery Plus,Pastries,Ohrid,3.2,km,20.0,Lunch,Clear,Card,3.0,False,3,1300,50
+332602,Snack Corner,Small plates,Kumanovo,1.7,km,25.0,Late night,Clear,Cash,4.0,False,3,800,0
+826931,City Grill,Grill,Skopje,3.9,km,30.0,Lunch,Clear,Card,3.0,False,2,630,140
+599834,Burger Bar 7,Burgers,Skopje,4 450,m,72.0,Late night,Rain,Card,1.0,False,5,1120,140
+794180,Snack Corner,Small plates,Skopje,1.4,km,,Lunch,Rain,Card,,False,5,1720,70
+970099,Sushi Bar,Sushi,Skopje,3 300,m,26.0,Late night,Clear,Card,4.0,False,3,880,170
+284913,City Grill,Grill,Skopje,1 400,m,18.0,Late night,Clear,Cash,4.0,False,2,510,110
+635541,Bakery Plus,Pastries,Ohrid,5.5,km,60.0,Late night,Clear,Cash,1.0,False,5,1040,0
+188388,Salad Bowl,Salad,Skopje,1.7,km,26.0,Lunch,Rain,Card,4.0,False,3,650,130
+164007,Snack Corner,Small plates,Skopje,4.7,km,42.0,Late night,Clear,Card,2.0,False,2,580,90
+909753,Bakery Plus,Pastries,Skopje,1.7,km,25.0,Late night,Clear,Card,4.0,False,2,590,40
+312377,Burger Bar 7,Burgers,Tetovo,2.3,km,33.0,Late night,Rain,Card,,False,4,1090,90
+386350,Home Kitchen,Traditional,Skopje,1 650,m,31.0,Lunch,Rain,Card,5.0,False,3,620,20
+765748,Sushi Bar,Sushi,Bitola,8.0,km,50.0,Lunch,Clear,Card,3.0,False,5,950,120
+486112,Snack Corner,Small plates,Tetovo,2.6,km,31.0,Dinner,Rain,Cash,3.0,False,2,800,0
+155291,Bakery Plus,Pastries,Bitola,3.9,km,44.0,Late night,Rain,Card,2.0,False,3,1150,100
+701352,Bakery Plus,Pastries,Skopje,2.6,km,25.0,Late night,Rain,Card,3.0,False,4,1120,50
+421364,City Grill,Grill,Bitola,6.4,km,,Late night,Clear,Cash,3.0,True,2,490,60
+743156,Home Kitchen,Traditional,Skopje,2.9,km,18.0,Lunch,Clear,Card,5.0,False,4,1070,100
+730605,Pizza House,Pizza,Bitola,5.1,km,36.0,Late night,Clear,Cash,1.0,False,3,720,0
+563578,Sushi Bar,Sushi,Prilep,2.8,km,25.0,Dinner,Clear,Card,3.0,False,2,470,20
+429383,Sushi Bar,Sushi,Kumanovo,5.1,km,32.0,Dinner,Rain,Card,2.0,False,2,490,40
+751240,Pizza House,Pizza,Tetovo,2.2,km,19.0,Dinner,Rain,Card,,False,3,770,30
+410020,City Grill,Grill,Kumanovo,2.0,km,,Dinner,Clear,Cash,5.0,True,1,220,0
+761021,Home Kitchen,Traditional,Skopje,2.1,km,17.0,Dinner,Rain,Card,4.0,True,4,1260,50
+189215,Bakery Plus,Pastries,Prilep,2.5,km,35.0,Dinner,Rain,Card,,False,3,780,70
+413394,Bakery Plus,Pastries,Skopje,3.0,km,46.0,Dinner,Clear,Card,,False,2,550,70
+429009,Sushi Bar,Sushi,Kumanovo,4.7,km,36.0,Lunch,Rain,Cash,3.0,False,1,180,10
+695616,Burger Bar 7,Burgers,Skopje,3.6,km,,Dinner,Rain,Card,2.0,True,3,740,110
+838915,Pizza House,Pizza,Skopje,3.0,km,25.0,Dinner,Rain,Card,5.0,False,4,1000,70
+266279,Sushi Bar,Sushi,Kumanovo,2 650,m,22.0,Late night,Rain,Cash,5.0,False,2,500,0
+935963,Burger Bar 7,Burgers,Skopje,1.6,km,19.0,Dinner,Clear,Cash,4.0,False,1,240,0
+763918,Home Kitchen,Traditional,Bitola,3.3,km,19.0,Late night,Clear,Cash,4.0,False,3,580,0
+215054,Burger Bar 7,Burgers,Skopje,1.6,km,,Lunch,Clear,Card,5.0,True,3,1210,40
+838302,Salad Bowl,Salad,Skopje,5.4,km,36.0,Dinner,Clear,Card,4.0,True,3,780,40
+940046,Bakery Plus,Pastries,Skopje,4.4,km,25.0,Late night,Rain,Cash,3.0,False,3,710,0
+426709,Sushi Bar,Sushi,Ohrid,1 550,m,31.0,Dinner,Rain,Card,3.0,False,3,820,20
+708589,Snack Corner,Small plates,Skopje,2 700,m,21.0,Late night,Clear,Card,4.0,False,2,480,20
+760849,Sushi Bar,Sushi,Ohrid,1.4,km,23.0,Lunch,Rain,Card,,False,3,700,70
+581694,Sushi Bar,Sushi,Skopje,4.6,km,31.0,Dinner,Rain,Card,5.0,False,2,660,30
+645731,Salad Bowl,Salad,Kumanovo,6.0,km,47.0,Dinner,Rain,Card,4.0,False,3,1350,100
+980780,Home Kitchen,Traditional,Ohrid,4.0,km,26.0,Dinner,Clear,Cash,,False,2,560,0
+486414,Bakery Plus,Pastries,Skopje,2.8,km,41.0,Dinner,Clear,Cash,5.0,False,1,370,0
+225133,Burger Bar 7,Burgers,Kumanovo,2.3,km,26.0,Lunch,Clear,Card,4.0,True,2,600,40
+863980,Burger Bar 7,Burgers,Bitola,4.1,km,37.0,Dinner,Clear,Card,2.0,False,1,290,10
+442045,Salad Bowl,Salad,Kumanovo,3.4,km,,Dinner,Clear,Card,,False,4,790,50
+933751,City Grill,Grill,Tetovo,2.9,km,,Dinner,Clear,Cash,4.0,True,1,420,20
+364381,Salad Bowl,Salad,Skopje,3.3,km,28.0,Dinner,Clear,Card,3.0,True,1,390,40
+915007,Snack Corner,Small plates,Tetovo,1 650,m,,Dinner,Rain,Card,4.0,True,3,1510,160
+835887,Burger Bar 7,Burgers,Ohrid,2.2,km,33.0,Lunch,Rain,Card,5.0,False,2,540,20
+356351,Snack Corner,Small plates,Bitola,2.2,km,23.0,Lunch,Clear,Card,5.0,False,1,180,30
+489712,Home Kitchen,Traditional,Skopje,1.4,km,18.0,Dinner,Clear,Card,5.0,False,4,640,30
+142337,Burger Bar 7,Burgers,Skopje,1.8,km,,Late night,Rain,Card,5.0,True,4,1270,20
+123413,Snack Corner,Small plates,Tetovo,3.3,km,,Late night,Clear,Card,4.0,True,5,1800,210
+666392,Sushi Bar,Sushi,Bitola,2.0,km,26.0,Lunch,Clear,Card,5.0,True,3,750,30
+837087,Snack Corner,Small plates,Skopje,2.5,km,,Dinner,Clear,Card,4.0,True,5,1830,270
+203170,Home Kitchen,Traditional,Skopje,5.3,km,42.0,Dinner,Clear,Card,3.0,False,4,820,100
+866306,Sushi Bar,Sushi,Bitola,2.4,km,19.0,Late night,Rain,Card,5.0,False,5,1410,40
+885138,Snack Corner,Small plates,Tetovo,1 700,m,,Late night,Clear,Cash,5.0,False,3,930,40
+919550,Sushi Bar,Sushi,Prilep,3.1,km,24.0,Dinner,Clear,Card,5.0,False,1,250,10
+135059,Snack Corner,Small plates,Tetovo,2.3,km,29.0,Late night,Clear,Card,4.0,False,5,1320,110
+938825,Bakery Plus,Pastries,Skopje,1 650,m,24.0,Late night,Clear,Card,,False,8,2840,170
+885288,Burger Bar 7,Burgers,Skopje,4.5,km,29.0,Lunch,Clear,Card,,True,2,850,20
+574425,Salad Bowl,Salad,Skopje,2.5,km,,Late night,Clear,Card,4.0,False,1,490,20
+316185,City Grill,Grill,Skopje,4.0,km,,Late night,Clear,Cash,4.0,True,3,960,0
+608455,Salad Bowl,Salad,Kumanovo,3.8,km,35.0,Dinner,Clear,Cash,,False,1,270,0
+824927,Snack Corner,Small plates,Kumanovo,1 550,m,16.0,Dinner,Clear,Card,5.0,False,3,690,40
+728708,Snack Corner,Small plates,Prilep,1 450,m,24.0,Late night,Clear,Card,,True,3,1150,30
+466129,Snack Corner,Small plates,Skopje,2.4,km,,Lunch,Rain,Card,2.0,True,2,430,10
+718333,City Grill,Grill,Kumanovo,4.5,km,39.0,Dinner,Clear,Card,4.0,False,3,650,140
+522701,Home Kitchen,Traditional,Skopje,2.2,km,,Dinner,Rain,Cash,,True,7,2010,0
+137450,Sushi Bar,Sushi,Skopje,1.7,km,24.0,Lunch,Clear,Card,3.0,False,2,490,90
+793322,Sushi Bar,Sushi,Bitola,2.0,km,,Dinner,Clear,Cash,4.0,True,3,460,10
+975071,Snack Corner,Small plates,Tetovo,2.5,km,28.0,Dinner,Clear,Cash,3.0,False,3,810,0
+974701,Pizza House,Pizza,Skopje,3.2,km,35.0,Dinner,Rain,Card,,False,5,1680,50
+880041,Burger Bar 7,Burgers,Skopje,3.6,km,34.0,Dinner,Clear,Cash,5.0,False,4,1050,0
+627029,Pizza House,Pizza,Tetovo,2.3,km,,Dinner,Clear,Card,4.0,True,3,890,30
+827425,City Grill,Grill,Bitola,2.9,km,,Dinner,Clear,Card,4.0,False,4,1150,50
+878804,Snack Corner,Small plates,Tetovo,2.4,km,20.0,Dinner,Clear,Card,5.0,True,7,2470,120
+680930,Snack Corner,Small plates,Ohrid,1 800,m,,Late night,Rain,Cash,4.0,True,5,1370,0
+753394,Burger Bar 7,Burgers,Ohrid,2.3,km,27.0,Lunch,Clear,Card,,False,5,1540,50
+454984,Snack Corner,Small plates,Prilep,3.5,km,27.0,Lunch,Clear,Card,4.0,False,1,240,10
+695291,Bakery Plus,Pastries,Skopje,1.8,km,22.0,Lunch,Rain,Card,3.0,False,3,870,100
+619172,City Grill,Grill,Skopje,5.1,km,24.0,Dinner,Clear,Card,5.0,False,3,1000,130
+974458,Burger Bar 7,Burgers,Skopje,2.3,km,27.0,Dinner,Clear,Card,5.0,False,4,1170,460
+703727,Home Kitchen,Traditional,Kumanovo,4.2,km,28.0,Late night,Rain,Cash,5.0,False,2,460,0
+345194,City Grill,Grill,Skopje,2.7,km,,Dinner,Clear,Card,4.0,True,3,830,60
+105731,Burger Bar 7,Burgers,Skopje,5 350,m,30.0,Late night,Rain,Card,,False,1,280,20
+378627,Sushi Bar,Sushi,Skopje,1.6,km,,Lunch,Clear,Card,3.0,False,3,950,100
+716989,Bakery Plus,Pastries,Bitola,3.0,km,28.0,Late night,Clear,Cash,5.0,False,2,750,0
+140177,Burger Bar 7,Burgers,Prilep,1.9,km,17.0,Late night,Clear,Cash,5.0,True,6,1400,60
+922286,Snack Corner,Small plates,Skopje,1.9,km,,Late night,Clear,Card,5.0,False,4,1180,40
+810454,Sushi Bar,Sushi,Skopje,2.4,km,28.0,Dinner,Clear,Card,3.0,False,4,1620,180
+510546,Salad Bowl,Salad,Skopje,5.2,km,23.0,Dinner,Clear,Cash,4.0,False,4,1180,0
+243948,Snack Corner,Small plates,Skopje,4.4,km,,Dinner,Clear,Cash,4.0,True,4,1230,0
+812511,Snack Corner,Small plates,Bitola,2.8,km,31.0,Lunch,Clear,Card,5.0,False,5,2230,90
+792283,City Grill,Grill,Bitola,2.7,km,23.0,Late night,Clear,Card,4.0,False,5,1380,90
+970570,City Grill,Grill,Prilep,2.4,km,,Lunch,Clear,Card,,False,4,1180,270
+145752,Pizza House,Pizza,Tetovo,5.3,km,34.0,Lunch,Rain,Card,3.0,False,3,1080,50
+776496,Snack Corner,Small plates,Skopje,3.9,km,39.0,Lunch,Rain,Cash,3.0,False,3,1020,0
+381746,Burger Bar 7,Burgers,Skopje,4.4,km,23.0,Lunch,Clear,Card,4.0,False,7,2180,100
+963136,City Grill,Grill,Bitola,6.7,km,53.0,Dinner,Clear,Card,4.0,False,2,700,120
+682117,Bakery Plus,Pastries,Skopje,2.9,km,24.0,Dinner,Clear,Cash,4.0,False,3,1080,0
+861627,City Grill,Grill,Tetovo,3.1,km,,Lunch,Clear,Cash,4.0,True,2,780,0
+945475,Home Kitchen,Traditional,Ohrid,3.0,km,,Lunch,Rain,Card,4.0,False,4,1230,120
+485308,City Grill,Grill,Skopje,2.4,km,25.0,Lunch,Clear,Card,,False,4,1570,50
+714606,Home Kitchen,Traditional,Kumanovo,4.9,km,31.0,Lunch,Clear,Card,3.0,False,4,1020,190
+729518,Sushi Bar,Sushi,Kumanovo,3.2,km,53.0,Lunch,Rain,Card,2.0,False,1,280,20
+539196,Snack Corner,Small plates,Tetovo,4.4,km,54.0,Dinner,Rain,Card,3.0,False,3,710,80
+105875,City Grill,Grill,Ohrid,1.8,km,,Lunch,Clear,Card,5.0,True,1,320,20
+871969,City Grill,Grill,Skopje,2 150,m,26.0,Dinner,Clear,Card,4.0,True,2,470,30
+294233,Bakery Plus,Pastries,Skopje,2.6,km,22.0,Lunch,Clear,Card,4.0,False,3,1180,260
+646269,Snack Corner,Small plates,Bitola,1.8,km,,Dinner,Clear,Card,4.0,True,3,1230,20
+983218,City Grill,Grill,Skopje,5.8,km,35.0,Lunch,Rain,Card,,False,4,1760,180
+740251,Sushi Bar,Sushi,Tetovo,3.3,km,32.0,Late night,Clear,Card,5.0,False,3,990,170
+611026,Bakery Plus,Pastries,Prilep,2 300,m,17.0,Late night,Clear,Cash,5.0,True,2,550,0
+869665,Pizza House,Pizza,Skopje,4.1,km,29.0,Late night,Rain,Cash,4.0,False,6,1500,70
+134759,Sushi Bar,Sushi,Kumanovo,2 600,m,19.0,Late night,Clear,Card,4.0,False,3,1350,110
+783492,Salad Bowl,Salad,Skopje,1.7,km,18.0,Late night,Clear,Card,5.0,False,2,460,40
+893046,Pizza House,Pizza,Kumanovo,3.1,km,23.0,Late night,Clear,Cash,4.0,False,3,740,0
+937749,Pizza House,Pizza,Skopje,1.9,km,22.0,Dinner,Rain,Card,4.0,False,3,690,10
+660638,Snack Corner,Small plates,Skopje,2 900,m,33.0,Dinner,Rain,Card,4.0,False,2,630,80
+514774,Pizza House,Pizza,Tetovo,3.4,km,31.0,Dinner,Clear,Card,4.0,False,3,640,60
+270939,Salad Bowl,Salad,Tetovo,3.1,km,27.0,Dinner,Clear,Card,4.0,True,3,520,20
+774218,Bakery Plus,Pastries,Skopje,1.3,km,12.0,Lunch,Clear,Card,4.0,False,5,1330,110
+404481,Salad Bowl,Salad,Kumanovo,5.4,km,,Late night,Rain,Card,3.0,True,3,700,20
+797860,Sushi Bar,Sushi,Prilep,3 250,m,35.0,Dinner,Clear,Cash,,False,3,640,50
+398975,Pizza House,Pizza,Skopje,4.1,km,28.0,Late night,Clear,Cash,5.0,False,3,1150,0
+413894,Home Kitchen,Traditional,Kumanovo,5.4,km,28.0,Lunch,Clear,Cash,5.0,False,5,1300,70
+278873,Snack Corner,Small plates,Skopje,1 300,m,20.0,Dinner,Clear,Card,5.0,True,1,310,60
+432926,Pizza House,Pizza,Skopje,2.1,km,22.0,Dinner,Clear,Cash,5.0,False,3,630,0
+141014,Pizza House,Pizza,Ohrid,4.4,km,30.0,Late night,Clear,Cash,3.0,False,3,900,0
+838701,City Grill,Grill,Skopje,3.4,km,54.0,Dinner,Rain,Card,2.0,False,1,360,50
+167720,Sushi Bar,Sushi,Tetovo,4.5,km,44.0,Dinner,Rain,Card,4.0,False,1,340,20
+919228,Snack Corner,Small plates,Tetovo,3.2,km,26.0,Late night,Clear,Card,4.0,False,4,1280,100
+619444,Salad Bowl,Salad,Tetovo,4.0,km,22.0,Lunch,Rain,Card,4.0,False,7,2360,110
+521802,Burger Bar 7,Burgers,Skopje,2.9,km,27.0,Late night,Clear,Card,3.0,False,1,290,20
+367635,Sushi Bar,Sushi,Ohrid,2.2,km,24.0,Dinner,Clear,Card,4.0,True,2,820,20
+907459,Pizza House,Pizza,Prilep,4.2,km,27.0,Lunch,Clear,Card,5.0,False,4,1340,50
+298579,Pizza House,Pizza,Tetovo,3.9,km,54.0,Lunch,Clear,Card,2.0,False,2,680,40
+327851,Home Kitchen,Traditional,Kumanovo,2 750,m,22.0,Dinner,Clear,Card,4.0,False,1,350,40
+412188,Snack Corner,Small plates,Kumanovo,2.7,km,27.0,Lunch,Rain,Cash,3.0,False,2,620,0
+880946,Home Kitchen,Traditional,Skopje,3.0,km,,Dinner,Clear,Cash,4.0,True,1,360,0
+306211,Snack Corner,Small plates,Tetovo,2.9,km,,Late night,Rain,Card,,True,2,490,30
+395473,Burger Bar 7,Burgers,Skopje,4.0,km,30.0,Lunch,Clear,Card,,False,2,500,50
+633393,Snack Corner,Small plates,Prilep,4.3,km,,Dinner,Rain,Card,2.0,True,1,240,10
+524824,Burger Bar 7,Burgers,Skopje,2.3,km,20.0,Lunch,Clear,Card,3.0,False,2,780,30
+559836,Burger Bar 7,Burgers,Skopje,4.6,km,,Late night,Clear,Card,4.0,False,2,360,70
+857471,Snack Corner,Small plates,Ohrid,1.8,km,22.0,Dinner,Clear,Card,4.0,False,3,870,110
+357775,Pizza House,Pizza,Skopje,2.1,km,18.0,Lunch,Rain,Card,4.0,False,2,520,20
+769790,Sushi Bar,Sushi,Skopje,2.5,km,27.0,Late night,Rain,Card,5.0,False,1,270,10
+735020,Pizza House,Pizza,Kumanovo,3.3,km,28.0,Lunch,Clear,Card,5.0,False,3,770,50
+767680,Home Kitchen,Traditional,Prilep,2.8,km,,Lunch,Clear,Card,5.0,True,2,950,90
+972914,City Grill,Grill,Skopje,2 550,m,22.0,Late night,Clear,Card,3.0,False,1,250,10
+441476,Bakery Plus,Pastries,Skopje,2.3,km,,Late night,Clear,Cash,,True,1,190,0
+598388,Bakery Plus,Pastries,Skopje,5.1,km,42.0,Dinner,Clear,Card,3.0,False,3,670,60
+276013,Salad Bowl,Salad,Skopje,2.6,km,42.0,Lunch,Rain,Card,,True,4,1020,100
+131343,Burger Bar 7,Burgers,Skopje,1 450,m,20.0,Dinner,Rain,Card,5.0,False,2,650,40
+247724,City Grill,Grill,Skopje,3.7,km,32.0,Dinner,Clear,Card,4.0,False,5,1540,520
+968481,Home Kitchen,Traditional,Skopje,1.4,km,19.0,Lunch,Clear,Card,4.0,False,1,240,10
+173053,Home Kitchen,Traditional,Skopje,3 700,m,35.0,Late night,Clear,Card,4.0,False,2,430,30
+478895,Sushi Bar,Sushi,Tetovo,5.2,km,67.0,Late night,Clear,Card,2.0,False,2,1050,70
+599529,Bakery Plus,Pastries,Kumanovo,2.8,km,51.0,Lunch,Rain,Card,2.0,False,2,830,70
+870441,Home Kitchen,Traditional,Skopje,2.1,km,24.0,Dinner,Clear,Card,3.0,False,2,850,130
+968257,Burger Bar 7,Burgers,Skopje,2.7,km,24.0,Lunch,Clear,Card,5.0,False,5,1990,170
+752436,Home Kitchen,Traditional,Skopje,2.3,km,33.0,Dinner,Rain,Card,5.0,False,1,270,20
+976511,Home Kitchen,Traditional,Skopje,2.9,km,,Dinner,Clear,Card,5.0,True,2,470,20
+739023,Snack Corner,Small plates,Skopje,3.1,km,33.0,Dinner,Clear,Card,5.0,False,3,820,50
+603521,City Grill,Grill,Prilep,4.5,km,47.0,Dinner,Clear,Card,3.0,False,5,720,40
+418950,Pizza House,Pizza,Skopje,1.3,km,26.0,Dinner,Clear,Cash,4.0,False,1,360,60
+526658,Snack Corner,Small plates,Prilep,5.5,km,42.0,Lunch,Clear,Card,4.0,False,3,930,110
+204367,Burger Bar 7,Burgers,Ohrid,4.4,km,32.0,Late night,Clear,Cash,3.0,False,1,310,0
+879547,Sushi Bar,Sushi,Ohrid,2.6,km,28.0,Dinner,Clear,Card,3.0,False,5,1330,50
+649202,Home Kitchen,Traditional,Skopje,2.8,km,39.0,Dinner,Clear,Cash,3.0,False,3,680,0
+473222,Bakery Plus,Pastries,Bitola,2 300,m,,Late night,Rain,Card,3.0,True,3,710,30
+199203,Pizza House,Pizza,Bitola,2 850,m,,Dinner,Clear,Card,4.0,True,6,1440,60
+247671,Sushi Bar,Sushi,Skopje,2 450,m,19.0,Lunch,Clear,Card,3.0,False,3,560,60
+322254,Bakery Plus,Pastries,Skopje,2.7,km,20.0,Dinner,Clear,Card,5.0,False,5,1590,220
+882362,Snack Corner,Small plates,Skopje,6.3,km,36.0,Late night,Clear,Card,3.0,True,3,820,120
+811374,Salad Bowl,Salad,Skopje,1.6,km,41.0,Dinner,Rain,Card,4.0,False,3,660,50
+362504,Sushi Bar,Sushi,Skopje,3.6,km,,Lunch,Clear,Card,5.0,True,5,1080,110
+120901,Sushi Bar,Sushi,Tetovo,1 200,m,,Dinner,Clear,Cash,4.0,True,4,840,0
+463435,Salad Bowl,Salad,Skopje,4.1,km,36.0,Late night,Clear,Cash,5.0,False,2,750,0
+951424,City Grill,Grill,Skopje,3.2,km,21.0,Late night,Clear,Card,4.0,True,2,460,50
+838472,Home Kitchen,Traditional,Skopje,1.5,km,34.0,Dinner,Clear,Cash,4.0,False,2,780,100
+948191,Pizza House,Pizza,Skopje,2.3,km,20.0,Lunch,Clear,Cash,4.0,False,4,1000,0

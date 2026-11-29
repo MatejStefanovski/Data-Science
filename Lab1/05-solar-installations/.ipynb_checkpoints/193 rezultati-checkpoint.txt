@@ -1,0 +1,16 @@
+193 rezultati
+1 od niv e duplikat
+192 unique rezultati
+vo 1viot task na kraj mi se pip install fileovite
+za missing values bilo nesto 193 - 22 - 49 = 122
+standardna devijacija e kolku se rasfrleni podatocite okolu nivnata prosecna vrednost (aritmetickata sredina)
+
+Корелацијата е статистичка мерка која ја опишува силата и насоката на врската помеѓу две променливи. Таа покажува дали и на кој начин промените во една променлива се поврзани со промените во друга променлива.
+
+p value <0.05 se prifakja H0 hipotezata, no dokolku e >0.05 H0 se prifakja
+
+confidence interval e na primer vo interval 95% znaci deka 95% od vrednostite se naogjaat vo toj interval
+
+
+
+0.0026 e na poslednata p value !IMPORTANT

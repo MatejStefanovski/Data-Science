@@ -1,0 +1,401 @@
+ride_id,ride_date,pickup_area,ride_type,booking_channel,traffic,payment,vehicle,distance_km,duration_min,fare,wait_min,fuel_surcharge,tip,driver_trips,rating
+84001,2025-11-02,Taftalidže,city,street hail,moderate,corporate account,electric,2.9,12,180,7,n.a.,100,1475,5
+84002,2025-11-02,Karpoš,city,phone,moderate,corporate account,sedan,6.7,21,330,2,35,20,1119,5
+84003,2025-11-05,Taftalidže,city,street hail,moderate,cash,sedan,4.7,14,250,6,37,20,1282,5
+84004,2025-11-05,Karpoš,city,app,heavy,cash,sedan,4.7,15,250,4,30,20,2272,4
+84005,2025-11-05,Centar,city,street hail,light,cash,sedan,4.7,15,260,5,34,30,905,4
+84006,2025-11-06,Kisela Voda,city,app,light,cash,electric,6.4,19,310,5,n.a.,10,619,4
+84007,2025-11-08,Karpoš,city,street hail,moderate,n.a.,sedan,4.0,15,230,6,23,50,1359,5
+84008,2025-11-08,Karpoš,city,phone,standstill,n.a.,sedan,5.4,19,280,6,33,60,3053,4
+84009,2025-11-10,Aerodrom,city,street hail,heavy,cash,sedan,3.8,11,n.a.,4,30,10,1090,5
+84010,2025-11-12,Zlokukjani,city,phone,heavy,cash,sedan,3.5,12,210,7,29,10,1926,4
+84011,2025-11-13,Butel,city,street hail,light,card,sedan,5.1,14,n.a.,3,39,30,740,4
+84012,2025-11-13,Kozle,city,street hail,moderate,card,sedan,4.1,14,240,6,40,20,3633,5
+84013,2025-11-14,Karpoš,city,app,light,corporate account,sedan,5.9,20,310,2,37,0,1078,5
+84014,2025-11-14,Gazi Baba,city,app,light,cash,electric,4.3,13,240,4,n.a.,40,785,4
+84015,2025-11-16,Čair,city,app,light,cash,sedan,3.4,13,210,12,32,20,2264,4
+84016,2025-11-17,Gazi Baba,city,phone,moderate,corporate account,minivan,6.2,18,300,6,24,20,643,4
+84017,2025-11-17,Butel,city,street hail,light,card,minivan,3.6,14,220,4,27,0,811,4
+84018,2025-11-17,Kisela Voda,city,street hail,moderate,cash,sedan,4.4,14,240,8,38,10,816,4
+84019,2025-11-17,Centar,city,street hail,heavy,cash,sedan,7.9,23,380,4,21,20,692,5
+84020,2025-11-18,Debar Maalo,city,street hail,moderate,card,sedan,6.0,20,300,4,25,50,6190,5
+84021,2025-11-18,Kozle,city,phone,moderate,card,sedan,7.5,24,380,3,20,20,1688,5
+84022,2025-11-19,Centar,city,street hail,heavy,cash,sedan,5.3,16,290,8,25,0,1304,4
+84023,2025-11-22,Centar,intercity,phone,standstill,card,electric,92.9,94,2320,5,n.a.,30,2145,5
+84024,2025-11-22,Taftalidže,city,app,light,cash,sedan,460.0,15,260,5,29,40,1426,5
+84025,2025-11-23,Gjorče Petrov,city,street hail,light,cash,sedan,4.7,12,n.a.,3,22,30,3113,4
+84026,2025-11-23,Aerodrom,city,app,light,card,sedan,3.5,11,210,6,34,50,1609,5
+84027,2025-11-24,Aerodrom,city,phone,light,card,electric,3.9,12,220,7,n.a.,30,619,5
+84028,2025-11-26,Gazi Baba,city,phone,heavy,card,sedan,4.9,15,n.a.,5,37,0,1843,4
+84029,2025-11-27,Karpoš,city,street hail,heavy,card,sedan,3.2,11,n.a.,4,36,0,1373,5
+84030,2025-11-28,Karpoš,city,phone,standstill,cash,sedan,5.8,18,310,4,25,40,1026,5
+84031,2025-11-29,Gazi Baba,city,phone,heavy,card,minivan,4.7,15,260,3,25,60,1490,5
+84032,2025-11-30,Kapištec,city,street hail,moderate,n.a.,minivan,6.6,21,350,7,30,0,1105,5
+84033,2025-12-01,Taftalidže,city,app,heavy,corporate account,sedan,1.8,8,130,5,21,20,751,5
+84034,2025-12-02,Karpoš,city,app,moderate,cash,minivan,4.3,13,220,4,37,10,2566,5
+84035,2025-12-02,Aerodrom,city,street hail,light,cash,minivan,5.6,15,n.a.,8,28,40,1104,4
+84036,2025-12-03,Gjorče Petrov,city,app,moderate,cash,sedan,3.6,10,230,3,25,120,1495,5
+84037,2025-12-05,Novo Lisiče,city,street hail,moderate,cash,sedan,5.0,16,270,5,37,0,819,5
+84038,2025-12-05,Centar,city,street hail,light,card,sedan,4.6,16,260,5,32,60,423,5
+84039,2025-12-05,Karpoš,city,street hail,moderate,card,sedan,5.3,17,280,4,31,30,940,4
+84040,2025-12-06,Avtokomanda,city,street hail,heavy,cash,sedan,8.7,27,n.a.,5,31,40,1087,5
+84041,2025-12-07,Čair,city,street hail,moderate,cash,sedan,4.6,14,260,5,32,20,2710,5
+84042,2025-12-08,Centar,city,phone,moderate,cash,sedan,5.1,15,280,7,26,10,837,5
+84043,2025-12-09,Taftalidže,city,phone,moderate,cash,minivan,4.0,14,230,5,33,40,1466,5
+84044,2025-12-09,Centar,city,phone,light,cash,sedan,3.2,11,180,7,31,20,660,5
+84045,2025-12-10,Avtokomanda,city,phone,heavy,cash,sedan,460.0,13,270,8,36,30,380,4
+84046,2025-12-11,Centar,city,phone,moderate,cash,sedan,5.1,15,280,7,24,20,811,5
+84047,2025-12-13,Butel,city,street hail,heavy,cash,sedan,4.2,17,260,4,39,0,558,5
+84048,2025-12-13,Centar,city,phone,heavy,corporate account,sedan,3.6,11,n.a.,6,31,0,1458,5
+84049,2025-12-14,Aerodrom,city,phone,standstill,cash,minivan,7.6,24,360,4,39,0,651,5
+84050,2025-12-14,Centar,city,street hail,heavy,card,sedan,3.2,12,200,5,38,90,614,5
+84051,2025-12-17,Novo Lisiče,city,app,standstill,card,electric,3.5,14,220,3,n.a.,10,1308,5
+84052,2025-12-17,Butel,intercity,phone,standstill,cash,electric,178.3,179,4470,9,n.a.,0,388,n.a.
+84053,2025-12-18,Aerodrom,city,street hail,heavy,card,sedan,2.9,10,n.a.,5,26,0,1612,5
+84054,2025-12-18,Centar,city,street hail,light,card,sedan,6.0,16,330,4,29,120,312,4
+84055,2025-12-19,Centar,city,phone,standstill,corporate account,sedan,3.5,16,220,7,25,50,1306,5
+84056,2025-12-19,Centar,city,street hail,moderate,cash,electric,5.1,15,n.a.,n.a.,n.a.,60,1371,5
+84057,2025-12-20,Kozle,city,phone,standstill,cash,minivan,3.8,11,220,3,23,20,341,4
+84058,2025-12-21,Centar,city,street hail,light,card,sedan,2.9,11,200,9,35,0,539,5
+84059,2025-12-22,Aerodrom,city,street hail,heavy,cash,sedan,4.7,15,n.a.,8,25,10,892,5
+84060,2025-12-23,Kisela Voda,city,app,moderate,cash,electric,5.8,15,320,5,n.a.,30,393,5
+84061,2025-12-25,Karpoš,city,phone,moderate,cash,electric,5.4,16,300,6,n.a.,40,1895,5
+84062,2025-12-26,Centar,city,phone,light,cash,sedan,4.1,14,250,3,25,0,1618,5
+84063,2025-12-28,Kisela Voda,city,phone,standstill,card,sedan,2.9,34,240,3,26,20,930,4
+84064,2025-12-29,Centar,city,phone,light,cash,sedan,5.6,18,300,3,29,10,880,5
+84065,2026-01-01,Aerodrom,city,phone,heavy,cash,sedan,6.7,22,330,4,29,50,1590,5
+84066,2026-01-03,Centar,city,phone,heavy,n.a.,electric,4.4,16,230,n.a.,n.a.,50,813,5
+84067,2026-01-03,Karpoš,city,street hail,moderate,card,sedan,8.7,24,420,5,29,30,892,5
+84068,2026-01-04,Kisela Voda,city,street hail,light,card,sedan,3.2,11,190,3,25,30,1060,5
+84069,2026-01-04,Butel,city,phone,moderate,card,sedan,5.6,17,310,n.a.,29,20,2346,5
+84070,2026-01-04,Gazi Baba,city,street hail,light,cash,sedan,5.7,20,n.a.,7,31,60,1716,4
+84071,2026-01-07,Centar,city,phone,standstill,card,sedan,3.1,14,180,3,25,40,902,5
+84072,2026-01-07,Čair,city,app,moderate,cash,sedan,4.3,14,n.a.,1,28,30,546,5
+84073,2026-01-07,Karpoš,city,app,standstill,card,sedan,4.5,18,260,12,21,0,458,4
+84074,2026-01-08,Kisela Voda,city,app,moderate,corporate account,sedan,4.0,12,210,8,36,0,710,5
+84075,2026-01-09,Čair,city,street hail,light,cash,sedan,5.2,16,270,3,38,0,711,5
+84076,2026-01-09,Centar,intercity,phone,standstill,cash,sedan,156.4,157,3920,5,24,0,675,5
+84077,2026-01-09,Karpoš,city,phone,moderate,card,minivan,4.3,18,280,3,29,20,1765,5
+84078,2026-01-12,Kisela Voda,city,phone,moderate,n.a.,sedan,4.9,13,240,n.a.,20,50,1679,5
+84079,2026-01-13,Čair,city,street hail,moderate,cash,minivan,2.3,11,150,8,38,30,1152,5
+84080,2026-01-13,Debar Maalo,city,phone,heavy,cash,sedan,3.0,11,210,4,31,30,620,5
+84081,2026-01-14,Aerodrom,city,street hail,standstill,card,sedan,6.8,21,320,5,30,0,2193,5
+84082,2026-01-14,Bunjakovec,city,street hail,moderate,card,sedan,8.2,25,n.a.,7,31,20,906,5
+84083,2026-01-16,Hipodrom,city,street hail,standstill,corporate account,minivan,4.4,15,250,5,24,0,2109,4
+84084,2026-01-16,Kisela Voda,city,street hail,heavy,cash,sedan,5.4,16,n.a.,9,23,0,1057,5
+84085,2026-01-18,Bunjakovec,city,phone,moderate,card,electric,3.6,11,200,3,n.a.,0,755,4
+84086,2026-01-19,Vlae,city,app,heavy,cash,sedan,5.4,19,270,3,32,50,1925,5
+84087,2026-01-19,Saraj,intercity,phone,moderate,cash,sedan,111.4,111,2790,9,38,30,893,4
+84088,2026-01-19,Kozle,city,street hail,moderate,cash,sedan,2.1,7,130,6,31,10,1711,4
+84089,2026-01-19,Gjorče Petrov,city,street hail,moderate,card,minivan,8.5,23,n.a.,5,23,20,824,5
+84090,2026-01-20,Saraj,city,street hail,heavy,cash,electric,6.0,16,n.a.,7,n.a.,50,2526,5
+84091,2026-01-20,Kisela Voda,city,street hail,moderate,card,sedan,3.3,10,180,5,36,60,259,5
+84092,2026-01-24,Kisela Voda,city,street hail,moderate,cash,sedan,6.4,19,n.a.,4,40,30,989,4
+84093,2026-01-24,Karpoš,city,street hail,standstill,corporate account,sedan,3.9,16,240,7,29,30,2096,4
+84094,2026-01-24,Gjorče Petrov,city,street hail,moderate,card,sedan,4.8,15,n.a.,2,25,30,1162,4
+84095,2026-01-25,Kisela Voda,city,phone,standstill,card,sedan,2.6,30,240,5,34,20,1150,5
+84096,2026-01-26,Centar,city,app,light,card,minivan,7.5,21,360,5,23,30,847,4
+84097,2026-01-26,Bunjakovec,city,app,moderate,n.a.,minivan,3.8,12,210,5,30,0,436,5
+84098,2026-01-27,Gjorče Petrov,city,street hail,heavy,corporate account,sedan,3.1,11,210,5,31,20,778,4
+84099,2026-02-01,Butel,city,app,light,cash,sedan,4.6,11,220,6,24,40,828,4
+84100,2026-02-02,Gjorče Petrov,city,phone,moderate,card,minivan,6.4,17,330,6,33,30,447,5
+84101,2026-02-05,Gazi Baba,city,app,moderate,cash,sedan,3.5,14,200,4,35,20,1416,4
+84102,2026-02-06,Gazi Baba,city,street hail,standstill,card,sedan,3.7,10,210,4,27,30,1175,5
+84103,2026-02-06,Taftalidže,city,street hail,moderate,cash,sedan,5.0,15,290,n.a.,38,10,929,5
+84104,2026-02-11,Aerodrom,city,street hail,light,corporate account,sedan,4.5,14,n.a.,n.a.,34,40,606,5
+84105,2026-02-14,Kisela Voda,city,street hail,standstill,cash,electric,4.1,15,230,3,n.a.,0,503,5
+84106,2026-02-17,Centar,city,app,standstill,cash,sedan,4.3,14,230,12,30,20,2351,5
+84107,2026-02-17,Karpoš,city,app,moderate,corporate account,minivan,7.3,21,370,6,36,20,1124,5
+84108,2026-02-18,Kisela Voda,city,app,heavy,cash,sedan,8.4,25,410,6,35,90,1775,5
+84109,2026-02-18,Karpoš,city,street hail,heavy,cash,sedan,4.0,13,210,n.a.,35,20,1000,5
+84110,2026-02-19,Aerodrom,city,phone,moderate,card,sedan,3.3,14,200,7,32,50,429,5
+84111,2026-02-21,Aerodrom,city,app,heavy,n.a.,sedan,6.2,18,290,2,20,50,1409,4
+84112,2026-02-24,Bardovci,city,phone,light,corporate account,sedan,3.4,12,200,5,39,50,790,5
+84113,2026-02-24,Karpoš,city,phone,heavy,card,sedan,4.8,16,260,5,22,0,455,5
+84114,2026-02-25,Karpoš,city,app,heavy,cash,sedan,3.4,13,190,3,38,40,2163,4
+84115,2026-02-25,Vizbegovo,city,phone,heavy,card,sedan,3.7,14,210,3,22,40,1996,5
+84116,2026-02-25,Aerodrom,city,app,moderate,cash,sedan,3.8,13,210,5,29,50,2544,5
+84117,2026-02-25,Nerezi,city,app,light,cash,sedan,4.5,15,240,5,30,30,838,4
+84118,2026-02-26,Kozle,city,street hail,light,card,electric,2.9,12,200,4,n.a.,10,1576,4
+84119,2026-02-27,Gazi Baba,city,street hail,light,n.a.,minivan,4.3,11,210,9,21,20,2166,4
+84120,2026-02-28,Kozle,city,phone,moderate,cash,sedan,4.5,13,250,2,39,20,1418,5
+84121,2026-03-02,Butel,city,street hail,standstill,card,sedan,5.6,17,n.a.,4,39,0,884,5
+84122,2026-03-02,Čair,city,street hail,heavy,cash,electric,6.4,18,n.a.,6,n.a.,0,796,4
+84123,2026-03-02,Aerodrom,city,street hail,light,card,sedan,4.8,12,240,4,34,20,544,5
+84124,2026-03-03,Novo Lisiče,city,app,moderate,cash,sedan,7.2,19,360,8,22,20,1103,5
+84125,2026-03-04,Novo Lisiče,city,street hail,moderate,cash,electric,7.3,22,350,5,n.a.,40,2104,5
+84126,2026-03-04,Gazi Baba,city,street hail,light,cash,sedan,5.6,17,300,12,24,10,979,3
+84127,2026-03-04,Taftalidže,city,street hail,light,cash,minivan,4.4,13,260,7,27,20,1328,4
+84128,2026-03-05,Kozle,city,app,moderate,card,minivan,7.7,21,370,4,24,60,3087,5
+84129,2026-03-06,Kisela Voda,city,street hail,light,card,sedan,3.4,11,n.a.,9,22,40,773,5
+84130,2026-03-06,Gjorče Petrov,city,street hail,moderate,cash,sedan,9.5,26,430,5,29,30,1863,5
+84131,2026-03-07,Centar,city,street hail,moderate,card,sedan,4.7,17,270,5,34,20,2630,4
+84132,2026-03-08,Aerodrom,city,street hail,light,cash,minivan,6.8,18,n.a.,6,25,20,888,5
+84133,2026-03-08,Centar,city,phone,heavy,card,minivan,3.0,11,170,3,24,0,1599,5
+84134,2026-03-09,Centar,city,phone,moderate,cash,electric,3.4,11,210,3,n.a.,50,1102,5
+84135,2026-03-10,Saraj,intercity,phone,heavy,card,electric,87.9,87,2160,4,n.a.,0,504,5
+84136,2026-03-11,Gazi Baba,city,phone,light,card,sedan,4.9,16,280,6,28,20,1224,5
+84137,2026-03-13,Novo Lisiče,city,street hail,moderate,card,sedan,6.3,18,310,5,25,30,1338,5
+84138,2026-03-13,Novo Lisiče,city,app,light,corporate account,electric,3.4,10,210,5,n.a.,20,1249,5
+84139,2026-03-13,Aerodrom,intercity,phone,light,card,electric,128.3,130,3210,5,n.a.,0,1328,4
+84140,2026-03-13,Taftalidže,city,street hail,moderate,card,minivan,6.0,19,310,7,32,90,1516,n.a.
+84141,2026-03-13,Butel,intercity,phone,moderate,cash,sedan,140.8,141,3510,4,33,20,874,5
+84142,2026-03-13,Butel,city,phone,light,card,sedan,420.0,12,220,5,24,30,1017,5
+84143,2026-03-16,Karpoš,city,street hail,moderate,corporate account,sedan,5.0,16,290,3,27,0,583,4
+84144,2026-03-18,Dračevo,city,street hail,heavy,card,sedan,4.6,15,n.a.,9,36,20,1726,4
+84145,2026-03-19,Butel,intercity,phone,moderate,corporate account,sedan,90.9,92,2270,10,21,20,1001,4
+84146,2026-03-19,Kisela Voda,city,phone,moderate,cash,sedan,5.6,16,290,n.a.,38,60,921,5
+84147,2026-03-20,Šuto Orizari,city,street hail,light,corporate account,sedan,5.4,17,n.a.,3,36,50,3663,n.a.
+84148,2026-03-21,Karpoš,city,app,light,n.a.,minivan,6.4,18,330,7,28,0,850,3
+84149,2026-03-22,Gazi Baba,city,street hail,light,n.a.,sedan,5.0,15,250,4,24,60,1663,5
+84150,2026-03-23,Kisela Voda,city,phone,standstill,card,minivan,2.9,33,240,5,21,10,577,5
+84151,2026-03-23,Gazi Baba,city,phone,moderate,cash,sedan,4.4,14,240,4,32,20,1704,n.a.
+84152,2026-03-23,Bardovci,city,street hail,moderate,card,sedan,3.0,12,190,6,35,30,478,5
+84153,2026-03-25,Gazi Baba,city,street hail,light,card,sedan,5.1,17,290,4,30,30,1730,4
+84154,2026-03-25,Centar,city,street hail,heavy,corporate account,sedan,4.0,16,n.a.,8,25,20,907,5
+84155,2026-03-26,Aerodrom,city,app,light,cash,sedan,4.9,20,300,6,39,20,2060,5
+84156,2026-03-27,Gazi Baba,city,phone,light,cash,sedan,5.1,17,280,6,32,30,641,5
+84157,2026-03-29,Centar,city,app,light,card,sedan,3.9,12,210,8,37,20,3191,5
+84158,2026-03-29,Aerodrom,city,street hail,moderate,card,sedan,4.8,17,260,7,34,0,1103,5
+84159,2026-03-29,Čair,city,phone,moderate,card,sedan,7.1,21,350,4,31,20,638,5
+84160,2026-03-30,Kisela Voda,city,app,heavy,cash,sedan,5.8,18,280,2,37,30,1189,5
+84161,2026-03-31,Čair,city,street hail,moderate,card,sedan,3.9,10,210,2,32,60,1535,5
+84162,2026-03-31,Debar Maalo,city,street hail,standstill,n.a.,sedan,5.5,19,n.a.,5,24,0,883,5
+84163,2026-03-31,Gazi Baba,city,phone,heavy,cash,sedan,4.9,15,260,11,32,20,641,4
+84164,2026-03-31,Aerodrom,city,app,light,card,sedan,5.6,14,n.a.,4,30,50,3240,5
+84165,2026-03-31,Kisela Voda,city,street hail,standstill,card,sedan,6.3,21,330,5,20,50,829,5
+84166,2026-04-01,Karpoš,city,phone,light,cash,sedan,3.2,13,200,5,33,50,488,4
+84167,2026-04-03,Karpoš,city,phone,standstill,cash,sedan,5.5,19,280,4,32,30,2992,5
+84168,2026-04-03,Aerodrom,city,phone,moderate,card,sedan,3.0,13,190,3,26,10,2959,5
+84169,2026-04-04,Kisela Voda,city,street hail,moderate,cash,minivan,3.7,12,n.a.,n.a.,34,30,1291,4
+84170,2026-04-04,Centar,city,phone,moderate,cash,minivan,5.6,12,290,12,40,20,896,5
+84171,2026-04-07,Čair,city,street hail,light,card,sedan,6.3,19,n.a.,4,33,40,2673,5
+84172,2026-04-08,Butel,city,phone,heavy,card,electric,4.5,14,240,7,n.a.,50,1858,4
+84173,2026-04-09,Kisela Voda,city,app,light,cash,sedan,2.3,9,180,n.a.,25,10,1666,5
+84174,2026-04-09,Šuto Orizari,city,phone,heavy,card,sedan,4.0,16,260,5,27,60,928,4
+84175,2026-04-09,Centar,city,phone,heavy,cash,sedan,5.5,17,270,3,31,40,1646,4
+84176,2026-04-11,Centar,city,street hail,light,cash,electric,6.2,18,n.a.,9,n.a.,20,2189,4
+84177,2026-04-12,Centar,city,street hail,light,corporate account,sedan,6.0,15,n.a.,5,39,0,3306,4
+84178,2026-04-14,Taftalidže,city,street hail,light,card,sedan,6.2,17,300,5,22,90,2378,5
+84179,2026-04-16,Centar,city,street hail,light,cash,sedan,5.1,16,270,5,36,40,1254,5
+84180,2026-04-16,Centar,intercity,phone,standstill,card,electric,43.2,45,1100,3,n.a.,10,1577,5
+84181,2026-04-16,Aerodrom,city,street hail,heavy,cash,sedan,8.3,25,400,9,25,40,1027,5
+84182,2026-04-17,Aerodrom,city,street hail,light,corporate account,minivan,6.5,19,n.a.,3,27,20,1210,5
+84183,2026-04-19,Centar,city,street hail,moderate,card,sedan,5.7,18,300,9,35,40,2094,5
+84184,2026-04-20,Čair,city,street hail,heavy,card,sedan,5.2,18,270,5,22,30,834,5
+84185,2026-04-20,Kozle,city,phone,standstill,card,sedan,2.6,34,240,3,37,0,2841,5
+84186,2026-04-22,Debar Maalo,city,street hail,light,cash,sedan,6.1,17,300,6,34,10,1602,5
+84187,2026-04-23,Centar,city,street hail,heavy,corporate account,sedan,8.9,24,420,2,23,0,1373,5
+84188,2026-04-25,Gazi Baba,city,street hail,light,cash,electric,5.1,14,270,9,n.a.,100,1076,5
+84189,2026-04-25,Butel,city,street hail,light,card,minivan,6.3,17,310,5,26,20,2390,5
+84190,2026-04-27,Aerodrom,city,app,standstill,card,sedan,5.7,18,300,3,25,20,1265,5
+84191,2026-04-27,Kisela Voda,city,app,light,corporate account,minivan,7.7,24,360,n.a.,29,50,623,4
+84192,2026-04-28,Gazi Baba,city,app,light,card,sedan,3.4,12,180,5,26,20,620,5
+84193,2026-04-28,Aerodrom,city,street hail,moderate,cash,sedan,4.2,14,n.a.,7,31,40,868,4
+84194,2026-04-29,Čair,city,app,moderate,card,sedan,3.6,11,220,n.a.,31,60,1633,5
+84195,2026-04-29,Kisela Voda,city,app,heavy,card,sedan,3.6,12,210,5,20,30,1062,5
+84196,2026-04-29,Čair,city,street hail,moderate,corporate account,electric,6.5,19,n.a.,4,n.a.,70,835,5
+84197,2026-04-30,Bunjakovec,city,app,heavy,cash,sedan,4.5,15,250,n.a.,25,10,1220,5
+84198,2026-05-01,Kozle,city,phone,light,cash,sedan,4.4,12,260,6,27,10,817,4
+84199,2026-05-02,Aerodrom,city,app,light,cash,sedan,4.1,14,230,4,23,40,1504,5
+84200,2026-05-02,Kapištec,city,street hail,moderate,corporate account,sedan,5.1,16,n.a.,6,23,20,2030,4
+84201,2026-05-02,Kisela Voda,city,phone,moderate,corporate account,sedan,3.8,13,220,4,36,0,1611,5
+84202,2026-05-04,Vlae,city,phone,light,cash,sedan,4.9,19,280,4,36,60,1332,n.a.
+84203,2026-05-06,Karpoš,city,street hail,moderate,card,sedan,7.9,21,390,4,33,20,465,5
+84204,2026-05-08,Debar Maalo,city,app,light,cash,sedan,5.7,16,280,7,36,20,2064,3
+84205,2026-05-08,Aerodrom,city,phone,light,cash,sedan,4.3,15,230,15,39,10,1213,4
+84206,2026-05-09,Karpoš,city,app,light,card,sedan,5.7,18,300,8,21,10,1132,5
+84207,2026-05-09,Karpoš,city,phone,light,card,sedan,6.0,19,310,6,36,0,947,5
+84208,2026-05-10,Gazi Baba,city,app,heavy,cash,minivan,4.6,18,260,4,28,10,2078,5
+84209,2026-05-10,Butel,city,app,moderate,cash,minivan,4.7,15,250,7,28,30,1020,5
+84210,2026-05-11,Aerodrom,city,street hail,light,n.a.,sedan,3.3,14,n.a.,9,25,60,890,4
+84211,2026-05-12,Kisela Voda,city,street hail,standstill,corporate account,electric,9.5,29,460,5,n.a.,30,629,5
+84212,2026-05-13,Centar,city,phone,moderate,card,sedan,6.4,18,330,7,30,10,1935,4
+84213,2026-05-15,Karpoš,city,street hail,heavy,card,sedan,2.8,9,170,4,34,10,241,5
+84214,2026-05-16,Butel,city,app,moderate,cash,minivan,2.7,11,190,5,31,0,1773,5
+84215,2026-05-16,Gjorče Petrov,city,street hail,moderate,cash,sedan,9.5,26,460,4,38,40,584,5
+84216,2026-05-17,Karpoš,city,street hail,moderate,card,minivan,6.5,19,330,7,40,30,2268,5
+84217,2026-05-19,Karpoš,city,street hail,moderate,cash,sedan,4.0,14,n.a.,4,38,0,853,5
+84218,2026-05-19,Debar Maalo,city,street hail,heavy,cash,sedan,6.8,24,n.a.,3,36,10,1989,5
+84219,2026-05-19,Centar,city,phone,moderate,n.a.,electric,4.3,13,220,9,n.a.,20,1211,4
+84220,2026-05-22,Kisela Voda,city,street hail,light,cash,sedan,7.7,19,n.a.,3,21,0,3251,5
+84221,2026-05-23,Bardovci,city,app,moderate,card,sedan,7.7,19,360,n.a.,27,0,1206,4
+84222,2026-05-24,Centar,city,app,moderate,cash,minivan,3.5,11,210,3,37,100,1573,4
+84223,2026-05-25,Debar Maalo,city,street hail,light,cash,sedan,2.5,9,170,6,25,30,994,5
+84224,2026-05-26,Kapištec,city,street hail,light,corporate account,minivan,4.1,15,260,3,23,90,802,5
+84225,2026-05-26,Centar,city,phone,moderate,card,sedan,6.3,20,310,14,21,20,1012,4
+84226,2026-05-30,Vlae,city,street hail,standstill,cash,electric,7.4,25,390,12,n.a.,20,1005,4
+84227,2026-05-30,Aerodrom,city,street hail,light,cash,sedan,8.1,22,n.a.,10,31,50,2944,4
+84228,2026-05-31,Karpoš,city,street hail,light,cash,sedan,6.7,17,n.a.,3,35,0,1190,5
+84229,2026-06-01,Gazi Baba,city,street hail,light,n.a.,minivan,500.0,13,n.a.,3,34,0,870,4
+84230,2026-06-02,Kisela Voda,city,street hail,standstill,card,minivan,3.8,16,n.a.,5,40,0,256,5
+84231,2026-06-02,Gazi Baba,city,app,heavy,card,sedan,5.6,17,290,2,34,0,351,5
+84232,2026-06-02,Taftalidže,city,street hail,moderate,card,sedan,4.4,17,n.a.,7,23,20,885,3
+84233,2026-06-04,Aerodrom,city,phone,moderate,card,sedan,5.3,16,280,2,34,20,957,5
+84234,2026-06-05,Centar,city,street hail,heavy,cash,sedan,5.4,16,280,7,25,40,2490,4
+84235,2026-06-06,Centar,city,street hail,moderate,cash,sedan,3.8,14,200,6,29,20,832,5
+84236,2026-06-06,Karpoš,city,street hail,moderate,cash,electric,3.6,13,190,3,n.a.,20,398,5
+84237,2026-06-06,Gjorče Petrov,city,app,moderate,cash,sedan,3.8,14,220,11,38,30,1615,n.a.
+84238,2026-06-09,Nerezi,city,street hail,moderate,card,sedan,2.8,13,n.a.,13,34,20,689,5
+84239,2026-06-13,Centar,city,app,moderate,cash,minivan,5.2,15,290,5,29,0,889,5
+84240,2026-06-13,Debar Maalo,city,phone,light,cash,sedan,3.8,14,220,8,27,0,2049,5
+84241,2026-06-14,Kozle,city,street hail,light,card,electric,9.2,27,n.a.,2,n.a.,40,1995,5
+84242,2026-06-15,Gjorče Petrov,city,street hail,heavy,card,electric,6.3,19,n.a.,3,n.a.,50,670,4
+84243,2026-06-16,Debar Maalo,city,app,heavy,corporate account,minivan,2.9,10,180,5,36,10,3316,5
+84244,2026-06-18,Aerodrom,city,street hail,moderate,cash,minivan,2.3,7,n.a.,3,27,70,924,5
+84245,2026-06-18,Gjorče Petrov,city,app,light,cash,sedan,2.9,9,180,4,25,20,897,5
+84246,2026-06-20,Zlokukjani,city,phone,moderate,card,sedan,3.2,15,220,4,21,50,862,5
+84247,2026-06-21,Karpoš,city,street hail,light,cash,sedan,5.3,17,n.a.,7,33,20,657,5
+84248,2026-06-21,Kisela Voda,city,street hail,moderate,cash,sedan,4.4,13,250,12,24,40,3723,4
+84249,2026-06-22,Bunjakovec,city,phone,light,cash,sedan,6.6,17,330,1,28,60,679,5
+84250,2026-06-23,Karpoš,city,street hail,heavy,corporate account,minivan,4.0,14,240,3,27,0,416,5
+84251,2026-06-23,Centar,city,street hail,moderate,card,minivan,6.2,21,n.a.,5,29,50,458,5
+84252,2026-06-23,Čair,city,app,heavy,cash,sedan,4.5,16,230,11,26,50,726,5
+84253,2026-06-24,Kisela Voda,city,street hail,moderate,card,sedan,3.6,12,250,n.a.,23,20,1026,5
+84254,2026-06-24,Butel,city,app,heavy,corporate account,sedan,6.4,21,310,4,24,20,1092,4
+84255,2026-06-24,Debar Maalo,city,phone,standstill,corporate account,electric,5.1,19,270,4,n.a.,0,1586,5
+84256,2026-06-25,Aerodrom,city,phone,standstill,cash,sedan,8.2,27,400,5,36,20,770,4
+84257,2026-06-26,Gazi Baba,city,phone,moderate,card,sedan,3.6,12,210,7,29,60,1660,5
+84258,2026-06-27,Aerodrom,city,app,light,cash,minivan,6.7,21,320,3,35,20,521,5
+84259,2026-06-27,Karpoš,city,phone,light,corporate account,sedan,4.9,15,270,8,32,30,1089,5
+84260,2026-06-27,Vlae,city,street hail,standstill,cash,sedan,7.4,24,n.a.,6,28,90,3416,3
+84261,2026-06-28,Centar,city,app,light,card,sedan,5.2,16,290,3,37,80,329,5
+84262,2026-06-28,Kozle,intercity,phone,moderate,card,sedan,49.7,49,1260,7,34,0,1716,5
+84263,2026-06-29,Gjorče Petrov,city,street hail,moderate,card,sedan,3.2,13,n.a.,n.a.,23,0,958,5
+84264,2026-06-30,Kisela Voda,city,phone,heavy,cash,sedan,6.6,18,320,5,38,30,802,5
+84265,2026-07-02,Aerodrom,city,phone,standstill,cash,sedan,3.2,15,220,8,33,10,3171,4
+84266,2026-07-04,Kapištec,city,app,standstill,card,electric,6.0,18,300,7,n.a.,0,402,4
+84267,2026-07-05,Novo Lisiče,city,app,light,cash,sedan,5.6,16,280,7,22,20,541,5
+84268,2026-07-05,Centar,city,street hail,light,card,sedan,3.4,10,n.a.,4,39,40,684,5
+84269,2026-07-06,Karpoš,city,street hail,heavy,card,minivan,3.9,13,210,3,38,20,2235,5
+84270,2026-07-07,Karpoš,city,street hail,light,corporate account,sedan,3.8,10,200,3,21,10,1835,5
+84271,2026-07-07,Vlae,city,phone,moderate,cash,sedan,5.6,16,280,3,25,0,1594,5
+84272,2026-07-07,Aerodrom,city,app,moderate,cash,sedan,8.2,24,430,8,28,60,700,4
+84273,2026-07-08,Gazi Baba,city,phone,moderate,cash,minivan,4.4,13,260,3,21,0,1191,5
+84274,2026-07-10,Karpoš,city,street hail,moderate,cash,sedan,4.6,11,250,4,39,0,1095,4
+84275,2026-07-10,Hipodrom,city,app,moderate,card,sedan,7.6,21,380,7,39,30,430,5
+84276,2026-07-11,Čair,city,app,heavy,card,sedan,3.6,12,220,n.a.,36,40,685,5
+84277,2026-07-13,Novo Lisiče,city,street hail,moderate,card,minivan,5.3,14,280,3,30,0,785,5
+84278,2026-07-14,Debar Maalo,city,app,standstill,cash,sedan,5.8,16,320,7,27,70,1004,5
+84279,2026-07-15,Gjorče Petrov,city,street hail,light,cash,sedan,3.5,10,180,6,37,80,1879,5
+84280,2026-07-16,Bunjakovec,city,street hail,light,card,electric,7.1,19,n.a.,3,n.a.,0,848,5
+84281,2026-07-17,Butel,city,phone,light,cash,sedan,6.1,21,310,2,22,20,1683,5
+84282,2026-07-17,Debar Maalo,city,app,heavy,cash,sedan,5.5,17,270,9,35,0,1126,5
+84283,2026-07-17,Aerodrom,city,street hail,moderate,card,sedan,6.2,19,n.a.,8,22,0,1094,5
+84284,2026-07-17,Taftalidže,city,phone,heavy,card,sedan,9.4,25,430,5,20,30,2394,5
+84285,2026-07-19,Kisela Voda,intercity,phone,light,cash,sedan,169.8,171,4250,2,28,10,552,5
+84286,2026-07-19,Centar,city,street hail,moderate,card,electric,6.7,22,340,5,n.a.,30,1107,4
+84287,2026-07-19,Aerodrom,city,street hail,moderate,n.a.,sedan,3.9,15,220,4,31,70,2031,5
+84288,2026-07-19,Novo Lisiče,city,street hail,heavy,corporate account,sedan,6.8,21,340,3,33,30,413,5
+84289,2026-07-20,Butel,city,street hail,moderate,card,minivan,3.6,13,210,15,24,40,919,4
+84290,2026-07-20,Kisela Voda,city,phone,moderate,card,minivan,5.6,17,270,3,38,100,1137,5
+84291,2026-07-21,Aerodrom,city,street hail,heavy,cash,sedan,3.9,14,240,8,40,30,679,5
+84292,2026-07-22,Aerodrom,city,app,light,card,electric,7.6,23,390,6,n.a.,30,1762,3
+84293,2026-07-22,Taftalidže,city,app,heavy,card,sedan,7.0,21,330,3,35,0,1551,4
+84294,2026-07-22,Kisela Voda,city,app,light,cash,minivan,6.5,15,320,4,37,0,1908,5
+84295,2026-07-23,Butel,city,street hail,standstill,cash,sedan,6.5,21,320,3,36,20,581,5
+84296,2026-07-23,Gjorče Petrov,city,app,heavy,card,minivan,5.8,19,260,5,24,80,1357,5
+84297,2026-07-23,Gazi Baba,city,phone,moderate,card,electric,9.1,25,430,4,n.a.,10,598,5
+84298,2026-07-27,Bunjakovec,city,phone,heavy,card,sedan,6.7,20,320,3,33,20,683,4
+84299,2026-07-28,Kisela Voda,city,app,light,cash,electric,4.6,15,250,5,n.a.,30,1203,4
+84300,2026-07-30,Taftalidže,city,phone,moderate,cash,sedan,3.0,6,180,4,40,30,630,5
+84301,2026-08-01,Šuto Orizari,city,app,light,card,electric,3.6,13,190,4,n.a.,10,1679,5
+84302,2026-08-01,Studeničani,city,app,moderate,card,sedan,4.3,17,230,5,37,30,2018,5
+84303,2026-08-03,Čair,city,street hail,heavy,cash,sedan,3.3,12,n.a.,7,30,0,779,4
+84304,2026-08-03,Čair,city,app,heavy,card,electric,4.7,17,250,9,n.a.,60,1924,5
+84305,2026-08-04,Centar,city,street hail,moderate,card,sedan,8.3,23,390,5,33,30,3322,5
+84306,2026-08-05,Saraj,city,app,moderate,card,sedan,3.2,10,170,24,27,70,801,4
+84307,2026-08-05,Butel,city,app,light,cash,minivan,4.8,14,250,7,25,80,879,5
+84308,2026-08-06,Vizbegovo,city,street hail,light,card,sedan,4.5,12,250,n.a.,32,20,1480,5
+84309,2026-08-06,Hipodrom,city,street hail,moderate,card,minivan,2.8,11,190,7,38,30,2890,5
+84310,2026-08-07,Kisela Voda,city,street hail,heavy,cash,sedan,3.7,13,210,25,32,30,1535,4
+84311,2026-08-09,Novo Lisiče,city,street hail,moderate,cash,electric,5.2,14,260,2,n.a.,20,2893,5
+84312,2026-08-10,Bunjakovec,city,phone,heavy,card,sedan,4.6,16,260,3,22,30,392,4
+84313,2026-08-11,Gjorče Petrov,city,phone,light,cash,sedan,2.1,9,170,6,32,20,2768,n.a.
+84314,2026-08-11,Vlae,city,app,moderate,card,sedan,4.6,15,280,3,32,30,1113,5
+84315,2026-08-12,Aerodrom,city,app,light,cash,sedan,3.7,10,210,n.a.,35,0,1255,4
+84316,2026-08-12,Gazi Baba,city,app,moderate,cash,minivan,5.4,18,280,4,30,0,957,4
+84317,2026-08-12,Bardovci,city,phone,moderate,card,sedan,4.5,14,230,8,22,120,947,5
+84318,2026-08-12,Kisela Voda,city,phone,heavy,card,sedan,8.4,28,390,3,27,10,902,5
+84319,2026-08-15,Butel,city,app,light,cash,sedan,5.0,15,280,4,26,30,2590,5
+84320,2026-08-16,Aerodrom,city,app,moderate,cash,sedan,5.7,16,290,6,30,0,692,5
+84321,2026-08-16,Karpoš,city,phone,standstill,n.a.,sedan,3.9,17,220,5,27,20,1514,4
+84322,2026-08-17,Aerodrom,city,street hail,standstill,cash,minivan,6.3,23,320,10,26,30,789,5
+84323,2026-08-17,Centar,city,app,heavy,card,sedan,6.7,20,340,7,34,30,1235,4
+84324,2026-08-17,Sopište,city,app,light,card,sedan,4.9,14,260,30,32,10,661,3
+84325,2026-08-18,Karpoš,city,app,light,cash,sedan,3.2,10,210,8,29,0,859,5
+84326,2026-08-19,Debar Maalo,city,street hail,moderate,card,minivan,4.0,17,210,5,31,40,1108,5
+84327,2026-08-19,Gazi Baba,city,phone,heavy,card,minivan,6.1,19,320,n.a.,24,50,1230,4
+84328,2026-08-19,Bunjakovec,city,app,heavy,cash,sedan,7.9,23,410,2,40,20,1054,5
+84329,2026-08-20,Centar,city,app,moderate,cash,sedan,6.3,19,340,7,39,30,760,5
+84330,2026-08-22,Centar,city,app,standstill,card,sedan,3.2,13,200,2,28,40,1809,5
+84331,2026-08-23,Gazi Baba,intercity,phone,moderate,card,sedan,177.7,178,4440,4,40,30,1559,n.a.
+84332,2026-08-23,Gazi Baba,city,phone,moderate,cash,electric,7.4,20,350,11,n.a.,0,572,4
+84333,2026-08-25,Vlae,city,phone,moderate,card,sedan,7.1,20,350,3,21,0,1391,5
+84334,2026-08-26,Čair,city,app,moderate,cash,sedan,5.0,14,260,4,40,40,711,4
+84335,2026-08-26,Karpoš,city,phone,standstill,card,sedan,4.3,17,260,4,34,20,3042,5
+84336,2026-08-26,Centar,city,phone,moderate,card,sedan,2.7,11,170,10,22,30,1026,5
+84337,2026-08-28,Karpoš,city,app,moderate,card,sedan,6.0,20,310,3,30,40,1118,5
+84338,2026-08-29,Aerodrom,city,app,moderate,cash,sedan,4.4,15,240,n.a.,25,30,613,5
+84339,2026-08-31,Aerodrom,city,app,standstill,cash,sedan,4.0,14,240,4,27,110,1042,5
+84340,2026-08-31,Nerezi,city,phone,standstill,cash,minivan,1.9,6,130,5,30,20,3214,4
+84341,2026-09-01,Bunjakovec,city,street hail,standstill,card,electric,5.5,18,300,6,n.a.,50,2019,5
+84342,2026-09-02,Čair,city,phone,standstill,cash,minivan,4.9,17,260,n.a.,31,30,639,5
+84343,2026-09-03,Studeničani,city,phone,heavy,card,sedan,3.2,9,200,5,26,10,928,5
+84344,2026-09-03,Centar,city,phone,moderate,card,electric,6.1,17,300,5,n.a.,60,453,4
+84345,2026-09-05,Butel,city,street hail,heavy,cash,sedan,3.6,14,220,5,40,70,1194,5
+84346,2026-09-07,Aerodrom,city,street hail,heavy,corporate account,minivan,5.8,19,n.a.,8,34,90,347,5
+84347,2026-09-07,Karpoš,city,phone,heavy,card,sedan,8.0,24,400,2,39,20,3540,5
+84348,2026-09-07,Čair,city,app,light,card,sedan,3.8,13,210,n.a.,39,20,1510,4
+84349,2026-09-08,Kisela Voda,city,app,moderate,n.a.,sedan,3.9,14,240,10,36,0,1299,3
+84350,2026-09-10,Centar,intercity,phone,light,card,sedan,92.3,94,2300,2,26,40,1665,5
+84351,2026-09-10,Dračevo,city,phone,moderate,card,sedan,6.0,18,310,4,20,0,1726,5
+84352,2026-09-10,Aerodrom,city,street hail,light,cash,sedan,4.0,9,200,8,38,50,464,4
+84353,2026-09-10,Aerodrom,city,phone,light,cash,electric,4.0,11,230,2,n.a.,90,667,4
+84354,2026-09-11,Centar,city,street hail,moderate,n.a.,sedan,7.5,22,380,4,28,30,508,5
+84355,2026-09-11,Centar,city,app,light,cash,sedan,4.3,12,240,5,34,50,444,5
+84356,2026-09-12,Kisela Voda,city,app,heavy,card,electric,5.1,19,290,3,n.a.,100,809,5
+84357,2026-09-12,Karpoš,city,street hail,heavy,cash,sedan,5.0,15,260,6,38,60,2046,5
+84358,2026-09-12,Taftalidže,city,street hail,moderate,cash,minivan,3.7,13,230,32,30,0,1431,4
+84359,2026-09-14,Kozle,city,street hail,light,cash,minivan,4.5,14,n.a.,5,36,0,941,5
+84360,2026-09-16,Gazi Baba,city,phone,light,card,sedan,5.3,19,280,26,40,40,523,4
+84361,2026-09-17,Kisela Voda,city,phone,light,cash,sedan,4.2,12,230,3,25,20,1249,5
+84362,2026-09-17,Aerodrom,city,app,heavy,corporate account,sedan,5.4,16,270,3,34,30,1961,5
+84363,2026-09-19,Bunjakovec,city,street hail,light,card,sedan,4.0,14,230,4,31,50,460,4
+84364,2026-09-20,Kapištec,city,phone,light,cash,sedan,3.2,11,180,n.a.,40,30,2916,5
+84365,2026-09-21,Centar,city,street hail,heavy,cash,sedan,8.0,22,410,8,33,50,877,5
+84366,2026-09-23,Aerodrom,city,street hail,moderate,card,electric,2.8,10,n.a.,4,n.a.,0,1468,5
+84367,2026-09-23,Kisela Voda,city,street hail,moderate,card,minivan,7.5,21,n.a.,4,25,40,1623,5
+84368,2026-09-25,Vlae,city,app,light,card,minivan,8.8,24,430,4,21,10,935,4
+84369,2026-09-27,Gjorče Petrov,city,phone,light,cash,sedan,8.2,23,400,2,32,20,1326,5
+84370,2026-09-27,Centar,intercity,phone,light,cash,sedan,76.3,77,1880,4,23,10,696,4
+84371,2026-09-29,Debar Maalo,city,app,standstill,card,sedan,7.6,26,360,3,25,30,1640,5
+84372,2026-09-30,Centar,city,app,light,cash,sedan,4.8,14,250,9,38,30,1165,4
+84373,2026-10-01,Gazi Baba,intercity,phone,moderate,cash,sedan,119.5,118,2990,4,26,20,1765,4
+84374,2026-10-01,Gjorče Petrov,city,street hail,moderate,n.a.,sedan,9.5,25,430,4,38,0,667,4
+84375,2026-10-01,Debar Maalo,city,app,light,cash,sedan,2.7,8,160,3,29,10,1818,5
+84376,2026-10-02,Sopište,city,app,light,card,sedan,7.4,18,360,5,26,0,332,4
+84377,2026-10-03,Centar,city,street hail,moderate,corporate account,sedan,2.8,8,170,8,22,30,879,4
+84378,2026-10-04,Gjorče Petrov,intercity,phone,heavy,cash,sedan,67.5,69,1680,6,29,30,1091,5
+84379,2026-10-05,Centar,city,street hail,moderate,card,sedan,3.6,12,n.a.,4,39,30,937,5
+84380,2026-10-07,Taftalidže,city,app,heavy,card,minivan,7.3,24,370,n.a.,31,90,2579,4
+84381,2026-10-08,Kisela Voda,city,street hail,moderate,card,sedan,4.9,16,n.a.,4,29,10,630,5
+84382,2026-10-10,Bunjakovec,city,app,heavy,card,minivan,5.4,19,290,9,34,30,3911,5
+84383,2026-10-12,Centar,city,street hail,moderate,card,minivan,3.0,11,n.a.,2,28,30,1113,5
+84384,2026-10-14,Gjorče Petrov,city,app,light,corporate account,sedan,5.4,17,260,7,24,10,1783,5
+84385,2026-10-14,Aerodrom,city,app,light,cash,sedan,4.5,13,220,6,30,0,413,4
+84386,2026-10-15,Aerodrom,city,app,moderate,card,electric,8.1,23,370,6,n.a.,10,3041,5
+84387,2026-10-17,Gjorče Petrov,city,app,heavy,card,sedan,9.5,28,460,7,26,0,572,5
+84388,2026-10-17,Butel,city,street hail,light,card,sedan,4.7,15,250,4,32,0,1115,4
+84389,2026-10-19,Kozle,city,app,moderate,n.a.,sedan,6.4,17,320,3,26,20,1084,5
+84390,2026-10-20,Čair,city,street hail,moderate,cash,electric,8.5,23,410,3,n.a.,20,1184,4
+84391,2026-10-21,Debar Maalo,city,street hail,moderate,card,sedan,5.4,17,n.a.,7,34,20,2067,4
+84392,2026-10-22,Centar,city,street hail,moderate,cash,sedan,3.9,15,230,12,29,20,1159,3
+84393,2026-10-24,Taftalidže,city,app,heavy,cash,minivan,3.0,10,180,n.a.,35,10,2364,5
+84394,2026-10-25,Karpoš,city,street hail,heavy,cash,sedan,4.2,14,230,10,40,10,439,4
+84395,2026-10-26,Gazi Baba,city,street hail,light,cash,sedan,3.9,13,n.a.,4,25,0,1055,4
+84396,2026-10-27,Centar,city,app,standstill,cash,sedan,6.5,21,340,30,33,50,924,3
+84397,2026-10-27,Saraj,city,phone,moderate,corporate account,minivan,3.5,10,200,3,21,30,1175,3
+84398,2026-10-28,Aerodrom,city,app,moderate,cash,sedan,7.2,19,350,11,25,40,632,5
+84399,2026-10-29,Saraj,city,street hail,moderate,cash,sedan,6.2,19,320,12,38,30,780,5
+84400,2026-10-30,Centar,city,street hail,light,cash,electric,4.5,16,240,4,n.a.,20,833,4
